@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Live Translator",
+  "description": "Tradutor simultâneo em tempo real de voz e texto com suporte a streaming, compatível com Vercel e servidores Node.js.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
